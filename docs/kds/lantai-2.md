@@ -47,7 +47,7 @@ y=30.0 +-----------------------------------+
 | Z2 | Hall servis (landing) | 124 | 0 | 234 | 330 | 1,90 x 5,69 |
 | Z3 | Hall penghubung (B2) | 0 | 330 | 348 | 420 | 6,00 x 1,55 |
 | Z4 | Kamar mandi bersama | 0 | 0 | 116 | 192 | 2,00 x 3,31 |
-| Z5 | Laundry | 0 | 200 | 116 | 330 | 2,00 x 2,24 |
+| Z5 | Toilet (dulu laundry, KAN-21) | 0 | 200 | 116 | 330 | 2,00 x 2,24 |
 | Z6 | Tangga (void) | 240 | 0 | 342 | 330 | 1,76 x 5,69 |
 | Z7 | Kamar 1 | 122 | 420 | 348 | 571 | 3,90 x 2,60 |
 | Z8 | Kamar 2 | 122 | 577 | 348 | 728 | 3,90 x 2,60 |
@@ -104,6 +104,13 @@ Palet: navy `#0b1f3a` (papan), teal `#16a596` (aksen), biru `#2563eb` (ikon), te
 | KAN-8 | Ruang makan (meja + kursi) dan pantry (kitchen set) | Selesai, live |
 | KAN-9 | Lounge: sofa L, meja kopi, karpet, TV dinding + konsol, bean bag, rak buku, tanaman; kaca fasad L2 gelap | Selesai, live |
 | KAN-10 | Tombol LT.1/LT.2 (kiri atas), kamera LT.2, tinggi lantai nyata 3,0 m | Selesai, live |
+| KAN-12 | Dinding luar L2 setinggi 3,0 m, area depan L1 terlihat dari balik kaca, tetangga mirip Street View | Selesai, live |
+| KAN-13 | Jalan depan: tiang listrik & kabel dihapus, halte dipindah ke antara KDS dan CV. Dua Bersaudara | Selesai, live |
+| KAN-14 | Papan nama: "KodeSolusindo" timbul + ikon AiniChat & kencang.in | Selesai, live |
+| KAN-15/16/17 | Halte BUS MEBIDANG + rambu STOP/HALTE, 8 staf istirahat di L2, kucing bisa naik ke L2 | Selesai, live |
+| KAN-18/19 | Plakat ruangan di dinding, home theater lengkap, AC 2,2 m, TV 95 inci 16:9 | Selesai, live |
+| KAN-20/21 | Dinding kamar & kamar mandi 2,2 m, kamar mandi lengkap, wastafel, pintu; ruang kedua jadi toilet kloset duduk | Selesai, live |
+| KAN-22/23 | Dispenser + galon AQUA (L1 & L2), celah fasad kaca L2 ditutup | Selesai, live |
 
 ### Perilaku tampilan
 
@@ -111,12 +118,35 @@ Palet: navy `#0b1f3a` (papan), teal `#16a596` (aksen), biru `#2563eb` (ikon), te
 - **LT.2**: interior L1 disembunyikan; cangkang ruko (dinding keliling, tangga, fasad dengan etalase +-2 m dan papan nama tepat di bawah pelat L2) serta ruko tetangga tampil setinggi satu lantai penuh 3,0 m. Lantai 2 berdiri di atasnya.
 - Pilihan lantai disimpan di `localStorage` kunci `kds:office-level` (terpisah dari kunci layout).
 
-### Screenshot (office.profgsc.id)
+### Screenshot (office.profgsc.id, 2026-11-20, build `main` 490b374)
 
-![Lantai 1 tetap](lantai-2/01-lantai1-tetap.jpg)
+**Lantai 1 (tampilan LT.1)**
+
+![Lantai 1](lantai-2/01-lantai1-tetap.jpg)
+
+**Lantai 2 — ikhtisar**
+
 ![Lantai 2 ikhtisar](lantai-2/02-lantai2-ikhtisar.jpg)
+
+**Kamar 1-4**
+
 ![Kamar 1-4](lantai-2/03-lantai2-kamar.png)
-![Ruang makan, pantry, lounge](lantai-2/04-lantai2-makan-lounge.png)
+
+**Ruang makan & pantry**
+
+![Ruang makan, pantry](lantai-2/04-lantai2-makan-lounge.png)
+
+**Kamar mandi, toilet & tangga**
+
+![Kamar mandi & toilet](lantai-2/05-lantai2-kamar-mandi-toilet.png)
+
+**Ruang istirahat (lounge) & home theater**
+
+![Lounge](lantai-2/06-lantai2-lounge-home-theater.png)
+
+**Fasad dua lantai**
+
+![Fasad dua lantai](lantai-2/07-fasad-dua-lantai.png)
 
 ### Deploy
 
