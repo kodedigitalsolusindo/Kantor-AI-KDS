@@ -5,23 +5,43 @@ Dibangun di atas [Claw3D](https://github.com/iamlukethedev/Claw3D) (lisensi MIT)
 [OpenClaw](https://docs.openclaw.ai) sebagai runtime agen.
 
 Lantai 1 dimodelkan dari ruko kantor KDS di Jl. Gatot Subroto, Medan: **fasad 6 m menghadap jalan, panjang 30 m**,
-diapit ruko tetangga selebar 4 m.
+diapit ruko tetangga selebar 4 m. Lantai 2 berisi kamar staf, ruang makan, dan ruang istirahat (lihat [lantai-2.md](lantai-2.md)).
 
 ## Screenshot
+
+Diambil 2026-11-20 dari office.profgsc.id (build `main` 490b374), HUD disembunyikan agar desain 3D terlihat penuh.
+
+### Lantai 1
 
 | | |
 |---|---|
 | ![Overview](screenshots/01-overview.png) | ![Lobi, resepsionis & ruang meeting](screenshots/02-lobi-resepsionis-meeting.png) |
-| Overview ruko & jalan | Lobi, resepsionis, ruang tunggu |
+| Overview ruko, jalan & tetangga | Lobi, resepsionis, ruang tunggu, ruang meeting |
 | ![Ruang meeting & Tata](screenshots/03-ruang-meeting-tata.png) | ![Area kerja agen](screenshots/04-area-kerja-agen.png) |
 | Ruang meeting (10 kursi + proyektor) & Tata | Area kerja 21 meja dengan iMac per tim |
-| ![Jalan & halte](screenshots/05-jalan-halte.png) | |
-| Fasad, teras, jalan & halte | |
+| ![Jalan & halte](screenshots/05-jalan-halte.png) | ![Belakang: pantry & tangga](screenshots/06-belakang-pantry-tangga.png) |
+| Fasad, teras, jalan & halte BUS MEBIDANG | Belakang: pantry, meja bundar, ruang server, tangga ke lantai 2 |
+| ![Fasad & papan nama](screenshots/07-fasad-papan-nama.png) | ![Deretan ruko & tetangga](screenshots/08-deretan-ruko-tetangga.png) |
+| Papan nama KodeSolusindo + ikon AiniChat & kencang.in | KDS di antara Secret Beauty Salon, CV. Dua Bersaudara & RM Sudi Mampir |
+
+### Lantai 2
+
+| | |
+|---|---|
+| ![Lantai 2 ikhtisar](lantai-2/02-lantai2-ikhtisar.jpg) | ![Kamar 1-4](lantai-2/03-lantai2-kamar.png) |
+| Ikhtisar Lantai 2 (tombol LT.2) | Kamar 1-4: bunk bed, lemari, meja, AC, pintu |
+| ![Ruang makan & pantry](lantai-2/04-lantai2-makan-lounge.png) | ![Kamar mandi & toilet](lantai-2/05-lantai2-kamar-mandi-toilet.png) |
+| Ruang makan 10 kursi, pantry, dispenser AQUA | Kamar mandi, toilet, wastafel, tangga ke LT.1 |
+| ![Lounge](lantai-2/06-lantai2-lounge-home-theater.png) | ![Fasad dua lantai](lantai-2/07-fasad-dua-lantai.png) |
+| Ruang istirahat: home theater, sofa L, staf istirahat | Fasad dua lantai dengan kaca depan Lantai 2 |
 
 ## Isi lantai 1
 
-- **Fasad**: kaca + mullion teal, pintu lipat, fascia ACP navy "KodeSolusindo", blade sign logo dua sisi, teras terakota, motor, jalan, halte, pohon, tiang & kabel listrik.
-- **Ruang tunggu**: sofa, meja, dispenser, tanaman, lampu (susunan diatur sendiri oleh pemilik — jangan diubah).
+- **Fasad**: kaca + mullion teal, pintu lipat, fascia ACP navy "KodeSolusindo" (tulisan timbul) dengan ikon AiniChat & kencang.in,
+  blade sign logo dua sisi, teras terakota, motor, jalan, halte "BUS MEBIDANG" dengan rambu STOP/HALTE, pohon.
+  Tanpa tiang & kabel listrik.
+- **Tetangga** (mengikuti Street View): kiri Secret Beauty Salon lalu ruko pink, kanan CV. Dua Bersaudara lalu RM Sudi Mampir.
+- **Ruang tunggu**: sofa, meja, dispenser AQUA + galon, tanaman, lampu (susunan diatur sendiri oleh pemilik — jangan diubah).
 - **Resepsionis**: front desk gaya hotel (blok putih glossy + kayu oak) mengisi penuh bukaan sekat, backdrop logo & nama PT,
   dan **Tata** — resepsionis penerima tamu (NPC) yang selalu standby dan menyapa.
 - **Ruang meeting**: meja persegi panjang 1,1 × 2,8 m, 10 kursi, layar proyektor di dinding belakang, proyektor plafon,
@@ -29,6 +49,17 @@ diapit ruko tetangga selebar 4 m.
 - **Area kerja**: 7 baris × 3 meja, iMac berwarna per tim (Mobile, Web, QA & UI/UX, SEO & Marketing), karpet & papan tim.
 - **Belakang**: pantry, toilet, ruang server, tangga ke lantai 2.
 - 2 kucing (British Shorthair abu-abu & Persia hitam) berkeliaran dari lobi sampai kantor.
+
+## Isi lantai 2
+
+Tombol **LT.1 / LT.2** di kiri atas berpindah lantai (tinggi lantai nyata 3,0 m). Detail denah & zona: [lantai-2.md](lantai-2.md).
+
+- **Kamar 1-4**: bunk bed, lemari, meja, AC dinding, pintu kayu terbuka ke koridor.
+- **Kamar mandi & toilet**: shower kaca, bak mandi + gayung, kloset duduk, wastafel + cermin di hall, dinding kaca buram.
+- **Ruang makan & pantry**: meja 10 kursi, kitchen set, kulkas, dispenser AQUA + galon.
+- **Ruang istirahat (lounge)**: home theater (TV 95 inci, tower & surround), sofa L, meja kopi, bean bag, AC.
+- **Fasad kaca** penuh dengan tiang sudut teal; tangga terhubung ke Lantai 1.
+- 8 staf NPC sedang istirahat (tidur, masak, cuci piring, makan, nonton TV, main HP); kucing bisa naik ke Lantai 2.
 
 ## Agen (OpenClaw)
 
@@ -53,6 +84,10 @@ diapit ruko tetangga selebar 4 m.
 | `src/features/retro-office/objects/imac.tsx` | Model iMac berwarna + badge `</>` |
 | `src/features/retro-office/objects/reception.tsx` | Front desk resepsionis |
 | `src/features/retro-office/objects/meetingTable.tsx` | Meja meeting persegi panjang |
+| `src/features/retro-office/objects/aquaDispenser.tsx` | Dispenser + galon AQUA (LT.1 & LT.2) |
+| `src/features/retro-office/scene/kdsLantai2.tsx` | Scene Lantai 2: pelat, dinding, kamar, kamar mandi/toilet, ruang makan, lounge, fasad kaca |
+| `src/features/retro-office/scene/kdsKamarLayout.ts`, `kdsMakanLayout.ts`, `kdsLoungeLayout.ts` | Data tata letak Lantai 2 (diuji di `tests/unit/kds*Layout.test.ts`) |
+| `src/features/retro-office/scene/kdsOffDuty.tsx` | 8 staf NPC istirahat di Lantai 2 |
 | `src/features/retro-office/RetroOffice3D.tsx`, `core/geometry.ts`, `core/navigation.ts` | Registrasi model & navigasi preset KDS |
 | `src/lib/office/floors.ts` | Hanya lantai OpenClaw yang aktif |
 | `server/gateway-proxy.js` | Proxy studio menandatangani koneksi dengan device identity sendiri + token server, sehingga token tidak pernah dikirim ke browser |
